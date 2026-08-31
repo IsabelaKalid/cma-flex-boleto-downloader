@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated downloads
+downloads/
+output/
+*.zip
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
